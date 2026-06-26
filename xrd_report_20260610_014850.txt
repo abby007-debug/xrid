@@ -1,0 +1,208 @@
+============================================================
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-10 01:48:50
+=
+
+Analysis: pattern_0.json
+Facility    : unknown
+Institution : unknown
+Composition : unknown
+Space group : unknown
+Simulated   : None
+Wavelength  : ? Å
+
+Peaks detected: 5
+  2θ = 12.687°  |  I = 36.3
+  2θ = 14.260°  |  I = 13.3
+  2θ = 20.403°  |  I = 6.5
+  2θ = 28.786°  |  I = 7.6
+  2θ = 38.560°  |  I = 4.1
+
+Scherrer Analysis:
+  Wavelength: 1.5406 Å (lab, Cu Kα)  INST_FWHM=0.05°
+  2θ=12.687°  FWHM=0.2196°  D=37.39 nm
+  2θ=14.260°  FWHM=0.2347°  D=34.92 nm
+  2θ=20.403°  FWHM=0.3363°  D=24.27 nm
+  2θ=28.786°  FWHM=0.3181°  D=26.11 nm
+  2θ=38.560°  FWHM=0.3321°  D=25.63 nm
+  Average D: 29.66 ± 5.39 nm
+
+Phase Matching:
+  No reference phase matched above 30% threshold.

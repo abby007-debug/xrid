@@ -1,0 +1,168 @@
+=======================================================
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:25:02
+=
+
+FTIR analysis of al_ftir_data.csv: peaks detected at 3645, 1390, and 1062 wavenumbers, assigned to OH, CH3, and C-O functional groups respectively. Surface chemistry interpretation indicates the presence of aluminum hydroxide and oxide species.

@@ -1,0 +1,189 @@
+============================================================
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:48:33
+=
+
+XRD analysis of EMPA sample (filepath: C:\Users\DELL\Downloads\opxrd\EMPA\pattern_0.json) identified the composition label as PbI2 and PbBr2 (space groups 164, 62). Peak detection yielded five reflections at 2θ = 12.687°, 14.260°, 20.403°, 28.786°, and 38.560° with corresponding intensities 36.3, 13.3, 6.5, 7.6, and 4.1 (arbitrary units). Scherrer crystallite size calculations (instrument‑corrected) gave D = 37.4 nm, 34.9 nm, 24.3 nm, 26.1 nm, and 25.6 nm for the respective peaks, averaging 29.7 ± 5.4 nm. Phase‑matching against the reference database returned the highest‑scoring phase as AlOOH (Boehmite, JCPDS 21‑1307) with 50 % peak coverage, 71.6 % intensity match and a combined score of 63.7 %; the strongest reference peak is present. This phase does not correspond to the expected PbI₂/PbBr₂ composition, indicating either (i) the presence of surface‑adsorbed Al‑containing phases (e.g., from sample handling), (ii) incomplete reference library for lead‑iodide/lead‑bromide phases, or (iii) mis‑labeling of the dataset. Further investigation with an expanded reference set or complementary techniques (e.g., FTIR, EDS) is recommended to resolve the discrepancy.
+
+Key results:
+- Detected peaks (2θ, intensity): 12.687° (36.3), 14.260° (13.3), 20.403° (6.5), 28.786° (7.6), 38.560° (4.1).
+- Average crystallite size: 29.7 nm (±5.4 nm).
+- Best‑matched phase: AlOOH (Boehmite) – mismatch with labeled PbI₂/PbBr₂.
+- Suggested next steps: verify sample preparation, expand phase database, or perform complementary compositional analysis.

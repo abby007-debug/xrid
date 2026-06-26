@@ -1,0 +1,212 @@
+============================================================
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 18:28:35
+=
+
+XRD Analysis Report
+
+File: test_xrd.csv
+
+Peak Detection:
+- 2θ = 25.556°, Intensity = 96.2 counts
+- 2θ = 35.155°, Intensity = 86.9 counts
+- 2θ = 43.353°, Intensity = 67.5 counts
+
+Scherrer Crystallite Size (pseudo‑Voigt, instrumental correction 0.05°):
+- 25.556°: D = 19.23 nm
+- 35.155°: D = 19.89 nm
+- 43.353°: D = 20.70 nm
+Average crystallite size = 19.94 ± 0.60 nm.
+
+Phase Matching (intensity‑weighted scoring, ≥30% coverage required):
+- Best match: α‑Al₂O₃ (Corundum) – JCPDS 46‑1212, space group R-3c.
+  * Coverage: 3 of 9 reference peaks (33.3%).
+  * Intensity score: 50.5%.
+  * Combined score: 46.9%.
+  * Strongest reference peak present.
+Interpretation: The diffraction pattern is consistent with crystalline α‑Al₂O₃ as the dominant phase. The modest coverage (just above the 30% threshold) suggests that minor secondary phases may be present but are below the detection limit of this measurement.
+
+Recommendations:
+- Acquire a higher‑resolution scan or longer counting time to improve peak statistics and confirm the presence/absence of additional phases.
+- Measure a LaB6 standard under identical conditions for a more accurate instrumental broadening correction.
+- Complement XRD with FTIR or Raman spectroscopy to verify surface chemistry and detect possible amorphous components.
+
+Prepared by: Materials Characterization AI
+Date: 2026‑06‑07

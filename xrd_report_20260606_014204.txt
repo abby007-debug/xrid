@@ -1,0 +1,168 @@
+=======================================================
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 01:42:04
+=
+
+The XRD analysis of the sample_xrd.csv file reveals that the material is primarily composed of ZnO with a hexagonal (wurtzite) crystal structure. The average crystallite size is approximately 21.66 nm. Notable observations include the presence of 7 distinct peaks, with the most intense peak occurring at 2θ = 31.704°. The Scherrer analysis indicates a relatively uniform crystallite size distribution, with a minimum size of 20.64 nm and a maximum size of 23.93 nm. The phase identification results confirm that the material is predominantly ZnO, with a high match confidence of 100%. The lattice parameters of the ZnO phase are a = 0.325 nm and c = 0.5207 nm, which are consistent with the reference JCPDS 36-1451. Overall, the XRD analysis suggests that the sample is a high-quality ZnO material with a well-defined crystal structure and uniform crystallite size distribution.

@@ -1,0 +1,168 @@
+=======================================================
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+         FTIR ANALYSIS REPORT
+         Generated: 2026-06-06 20:18:54
+=
+
+The surface chemistry of the analyzed material indicates the presence of MgO, silicone oil, adsorbed water, and organic contamination. The surface phases detected include MgO, silicone oil, adsorbed water, and organic contamination. The surface chemistry suggests that the material has a hydrophobic character due to the presence of silicone oil, but also has a hydrophilic character due to the presence of adsorbed water. The corrosion behavior of the material is expected to be improved due to the presence of a metal oxide layer and silicone oil. However, the presence of organic contamination may affect the material's wettability and corrosion behavior. The surface chemistry is consistent with the expected chemistry for AZ31 Mg alloy, with the presence of MgO and silicone oil indicating a laser-induced thermal oxidation and hydrophobic surface treatment.

@@ -1,0 +1,195 @@
+============================================================
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-07 19:30:43
+=
+
+XRD analysis of EMPA sample (pattern_0.json) containing PbI2 and PbBr2:
+
+- Detected 5 diffraction peaks at 2θ = 12.687°, 14.260°, 20.403°, 28.786°, 38.560° with respective intensities.
+- Scherrer crystallite size estimates: 37.4 nm, 34.9 nm, 24.3 nm, 26.1 nm, 25.6 nm; average crystallite size = 29.7 ± 5.4 nm.
+- Phase matching against the reference database returned AlOOH (Boehmite) with 50% peak coverage and 71.6% intensity match (score 63.7%). This does not correspond to the known composition (PbI2, PbBr2), indicating the reference library lacks the appropriate lead halide phases for this measurement.
+
+Interpretation:
+The diffraction pattern is consistent with a mixed lead iodide/lead bromide material, but the automated phase matcher could not identify these phases, instead suggesting a best‑fit to AlOOH due to overlapping peak positions. The crystallite size is on the order of ~30 nm, suggesting nanocrystalline domains. Further analysis with an expanded reference database containing PbI2 (JCPDS 15-0806) and PbBr2 (JCPDS 73-0455) would be required for definitive phase identification.
+
+Recommendations:
+1. Update the phase‑matching reference set to include lead halide standards.
+2. Consider complementary techniques (e.g., EDS, FTIR) to confirm halide composition.
+3. If possible, re‑measure with higher 2θ range to capture additional characteristic peaks of PbI2/PbBr2.

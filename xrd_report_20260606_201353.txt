@@ -1,0 +1,168 @@
+=======================================================
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+         XRD ANALYSIS REPORT
+         Generated: 2026-06-06 20:13:53
+=
+
+The XRD analysis of the provided file reveals a material with 13 detected peaks. The Scherrer analysis indicates an average crystallite size of 27.48 nm. Phase matching results suggest that the material is likely Al (FCC - Cubic) with a 100% match, although Al2O3 (Corundum) and Al(OH)3 (Gibbsite) are also possible matches. Notable observations include the presence of sharp peaks, indicating a high degree of crystallinity.

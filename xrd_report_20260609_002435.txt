@@ -1,0 +1,187 @@
+============================================================
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+            XRD ANALYSIS REPORT
+            Generated: 2026-06-09 00:24:35
+=
+
+Database analysis of EMPA pattern_0.json (PbI2, PbBr2):
+- Detected 5 diffraction peaks at 2θ = 12.687°, 14.260°, 20.403°, 28.786°, 38.560° with intensities 36.3, 13.3, 6.5, 7.6, 4.1 (arbitrary units).
+- Scherrer crystallite size estimates: 37.4 nm (12.687°), 34.9 nm (14.260°), 24.3 nm (20.403°), 26.1 nm (28.786°), 25.6 nm (38.560°). Average crystallite size = 29.7 ± 5.4 nm.
+- Phase matching against the OPXRD database yielded no phase with a score above the 30% confidence threshold. The dataset label indicates a mixed composition of PbI2 and PbBr2, but the limited peak set and possible peak overlap prevented a confident match.
+- Recommendation: acquire higher‑resolution XRD data covering a broader 2θ range or use complementary techniques (e.g., FTIR, Raman) to confirm the presence of both iodide and bromide phases.
